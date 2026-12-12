@@ -1,5 +1,5 @@
 ---
-title: "NOUKOUA auto"
+title: "Noukoua Auto"
 url: /gatineau/noukoua-auto/
 shop: car repair
 ---

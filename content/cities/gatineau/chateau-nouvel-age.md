@@ -1,5 +1,5 @@
 ---
-title: "Chateau Nouvel Age"
+title: "Château Nouvel Âge"
 url: /gatineau/chateau-nouvel-age/
 shop: beauty
 ---
